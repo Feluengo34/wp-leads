@@ -1,0 +1,7 @@
+{
+    "version": "2.0.0",
+    "package": "https://raw.githubusercontent.com/Feluengo34/wp-leads/v2.0.0/baobab-leads.zip",
+    "sha256": "cf5a26d803a2074934c946804cba8bbab752dbeb837e7a72fc6dbb0a7e41c5cf",
+    "firma": "2vI2NB2IbF0lzOHbldXCeOL8HWTNYYHqCEBMZz00CGxk3WJJwIsOfAP3VM80LRZgZzpkYMK3nXzfPdyCO5qXAg==",
+    "requires_php": "7.4"
+}
