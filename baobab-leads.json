@@ -1,7 +1,7 @@
 {
-    "version": "2.0.2",
-    "package": "https://raw.githubusercontent.com/Feluengo34/wp-leads/v2.0.2/baobab-leads.zip",
-    "sha256": "2baf32e545c86f54b4681da36e8e781acc95673de20ca11d6c82ab9014446c49",
-    "firma": "R5UulaQBW6iNWjmGAjGJUNMjjYT6xbkWIuvDk/wJjzegCGxnsmnbNeHD35w5LgxVesLI7EvYpOVxDofJCiLbCA==",
+    "version": "2.1.0",
+    "package": "https://raw.githubusercontent.com/Feluengo34/wp-leads/v2.1.0/baobab-leads.zip",
+    "sha256": "8c3f2da6c657e4a7e6507d8259e29ac5133e952ffa1624c0703aad820a0a4085",
+    "firma": "3p1nx5RF3KMsMP0tApQFtQkt1BkHVkMNSJTt/99SMJkeNo6QW+00zcnChiNX8jW4Vl4TgkW6pMEOh0GHYcqFDw==",
     "requires_php": "7.4"
 }
